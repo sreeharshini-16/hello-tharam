@@ -15,7 +15,7 @@ days_left = (target - today).days
 line = "=" * 46
 
 print(line)
-print(f"  Hello, I am {name}")
+print(f"  Hello, I am {name}! Welcome to my coding journey.")
 print(line)
 print(f"  About me : {tagline}")
 print()
